@@ -1,0 +1,6 @@
+jumlah_kopi_str = input("Masukkan jumlah pesanan kopi: ")
+jumlah_roti_str = input("Masukkan jumlah pesanan roti ")
+print(f"Tipe data awal jumlah kopi: {type(jumlah_kopi_str)}\nTipe data awal jumlah roti: {type(jumlah_roti_str)}")
+jumlah_kopi_int = int(jumlah_kopi_str)
+jumlah_roti_int = int(jumlah_roti_str)
+print(f"Tipe data setelah konversi {type(jumlah_kopi_int and jumlah_roti_int)}")
